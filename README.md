@@ -7,7 +7,7 @@
 
 ## Live Web App
 
-Live URL: [https://customer-churn-streamlit.streamlit.app/](https://customer-churn-app-bflmftduy98etvn6o4h52a.streamlit.app/
+Live URL: https://customer-churn-streamlit.streamlit.app/](https://customer-churn-app-bflmftduy98etvn6o4h52a.streamlit.app/
 
 ## Project Overview
 
